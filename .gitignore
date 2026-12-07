@@ -28,3 +28,10 @@ app/data/
 
 # Optional local rebuild artifacts
 app/bin/*.tmp
+
+# Go build outputs (tools/tgm)
+tools/tgm/*.exe
+tools/tgm/cmd/
+
+# Temporary tdl output captured during troubleshooting
+tmp-*.json
